@@ -10,7 +10,7 @@ This project configures full VLAN segmentation across OPNsense, a TP-Link TL-SG1
 
 This is Part 2 of a multi-part home lab series:
 
-- [Part 1 — OPNsense Firewall/Router Deployment](https://github.com/TannerHollaway/ReplacingHomeRouterWithOPNsense)
+- Part 1 — [OPNsense Firewall/Router Deployment](https://github.com/TannerHollaway/ReplacingHomeRouterWithOPNsense)
 - **Part 2 — VLAN Segmentation and Multi-SSID Wireless Setup** ← you are here
 - Part 3 — [Windows Server 2022 Active Directory Domain](https://github.com/TannerHollaway/Windows-Server-2022-Active-Directory-Domain)
 - Part 4 — [Domain Expansion & Security Instrumentation](https://github.com/TannerHollaway/Domain-Expansion-Security-Instrumentation)
