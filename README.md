@@ -59,7 +59,7 @@ ISP Modem → Existing Router (192.168.1.1)
 | 20 | Guest | 10.20.20.0/24 | 10.20.20.1 | 10.20.20.100–200 | Internet only — isolated |
 | 30 | IoT | 10.30.30.0/24 | 10.30.30.1 | 10.30.30.100–200 | Internet only — fully isolated |
 
-**Subnet choice rationale:** The `10.0.0.0/8` private range was chosen over `192.168.x.x` because it provides significantly more address space and flexibility for future route summarization. The VLAN ID is embedded in the second and third octets intentionally — `10.10.10.x` is VLAN 10, `10.20.20.x` is VLAN 20 — making the subnet immediately readable from any IP address without needing to cross-reference documentation. `/24` was chosen for simplicity and familiarity; 254 usable addresses per VLAN is more than sufficient for any home lab segment, and the math is trivial.
+**Subnet choice rationale:** Our Subnets are very different from part 1. I decided to go with 3 simple Subnets for project simplicity and tidyness. I decided not to update part 1 to show how my thinking has evolved over the course of the project. The `10.0.0.0/8` private range was chosen over `192.168.x.x` because it provides significantly more address space and flexibility for future route summarization. The VLAN ID is embedded in the second and third octets intentionally — `10.10.10.x` is VLAN 10, `10.20.20.x` is VLAN 20 — making the subnet immediately readable from any IP address without needing to cross-reference documentation. `/24` was chosen for simplicity and familiarity; 254 usable addresses per VLAN is more than sufficient for any home lab segment, and the math is trivial.
 
 ---
 
