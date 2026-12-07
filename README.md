@@ -14,7 +14,7 @@ This is Part 2 of a multi-part home lab series:
 - **Part 2 — VLAN Segmentation and Multi-SSID Wireless Setup** ← you are here
 - Part 3 — [Windows Server 2022 Active Directory Domain](https://github.com/TannerHollaway/Windows-Server-2022-Active-Directory-Domain)
 - Part 4 — [Domain Expansion & Security Instrumentation](https://github.com/TannerHollaway/Domain-Expansion-Security-Instrumentation)
-- part 5 — [Splunk SIEM, Logging & Attack Simulation](https://github.com/TannerHollaway/Settinup-Up-Splunk-and-Simulating-attacks)
+- Part 5 — [Splunk SIEM, Logging & Attack Simulation](https://github.com/TannerHollaway/Setting-Up-Splunk-and-Simulating-attacks)
 
 
 **Skills demonstrated:** VLAN design, inter-VLAN routing, 802.1Q trunking, managed switch configuration, wireless SSID-to-VLAN mapping, stateful firewall rules, DHCP scoping, and network segmentation strategy.
